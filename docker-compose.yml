@@ -1,0 +1,50 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: plagiarism
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-plagiarism}
+      POSTGRES_DB: plagiarism
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U plagiarism"]
+      interval: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://plagiarism:${POSTGRES_PASSWORD:-plagiarism}@db:5432/plagiarism
+      CORS_ORIGINS: http://localhost:8080
+    volumes:
+      - uploads:/app/data/uploads
+      - reports:/app/data/reports
+      - cache:/app/data/cache
+      - hf-cache:/home/appuser/.cache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  pgdata:
+  uploads:
+  reports:
+  cache:
+  hf-cache:

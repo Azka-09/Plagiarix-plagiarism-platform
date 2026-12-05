@@ -1,0 +1,32 @@
+# Runtime + test dependencies WITHOUT the PyTorch stack (used by CI and lightweight installs).
+# Versions are the ones the test suite was run against.
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+email-validator==2.4.0
+SQLAlchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9
+langgraph==1.2.24
+langchain-core==1.8.5
+openai==3.60.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+scikit-learn==1.9.1
+faiss-cpu==1.16.0
+pymupdf==2.2
+python-docx==1.2.0
+reportlab==5.1.2
+arabic-reshaper==3.1.0
+python-bidi==0.6.12
+bcrypt==5.0.0
+PyJWT==2.15.1
+python-multipart==0.0.34
+tree-sitter==0.27.0
+tree-sitter-language-pack==1.28.0
+Pygments==2.21.0
+httpx==0.29.0
+pytest==9.2.0
+pytest-cov==7.1.0

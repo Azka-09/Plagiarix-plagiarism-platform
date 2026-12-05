@@ -1,0 +1,33 @@
+from app.models.entities import (
+    AgentLog,
+    AnalysisType,
+    AuditLog,
+    CodeSubmission,
+    DatasetSource,
+    Document,
+    Report,
+    Role,
+    SimilarityMatch,
+    SimilarityResult,
+    Submission,
+    SubmissionStatus,
+    SystemSetting,
+    User,
+)
+
+__all__ = [
+    "AgentLog",
+    "AnalysisType",
+    "AuditLog",
+    "CodeSubmission",
+    "DatasetSource",
+    "Document",
+    "Report",
+    "Role",
+    "SimilarityMatch",
+    "SimilarityResult",
+    "Submission",
+    "SubmissionStatus",
+    "SystemSetting",
+    "User",
+]

@@ -1,0 +1,40 @@
+{
+  "description": "Manually labelled evaluation pairs. All texts are short synthetic samples written for this project (see README.md); they are NOT a validated real-world dataset.",
+  "document_pairs": [
+    {"a": "en_original.txt", "b": "en_copied.txt", "label": 1, "category": "exact"},
+    {"a": "en_original.txt", "b": "en_paraphrased.txt", "label": 1, "category": "paraphrase"},
+    {"a": "en_original.txt", "b": "en_unrelated.txt", "label": 0, "category": "unrelated"},
+    {"a": "en_original.txt", "b": "ai_style_sample.txt", "label": 0, "category": "same_topic"},
+    {"a": "en_original.txt", "b": "human_style_sample.txt", "label": 0, "category": "same_topic"},
+    {"a": "ur_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "ar_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "ps_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "pa_gurmukhi_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "pa_shahmukhi_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "skr_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "bal_translation.txt", "b": "en_original.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "ur_translation.txt", "b": "pa_shahmukhi_translation.txt", "label": 1, "category": "cross_lingual"},
+    {"a": "ur_unrelated.txt", "b": "en_original.txt", "label": 0, "category": "cross_lingual_unrelated"},
+    {"a": "ur_translation.txt", "b": "en_unrelated.txt", "label": 0, "category": "cross_lingual_unrelated"},
+    {"a": "ar_translation.txt", "b": "ur_unrelated.txt", "label": 0, "category": "cross_lingual_unrelated"},
+    {"a": "ur_translation.txt", "b": "ur_unrelated.txt", "label": 0, "category": "unrelated"}
+  ],
+  "code_pairs": [
+    {"a": "python_original.py", "b": "python_renamed.py", "label": 1, "category": "renamed"},
+    {"a": "python_original.py", "b": "python_reordered.py", "label": 1, "category": "reordered"},
+    {"a": "python_original.py", "b": "python_unrelated.py", "label": 0, "category": "unrelated"},
+    {"a": "java_original.java", "b": "java_modified.java", "label": 1, "category": "renamed"},
+    {"a": "java_original.java", "b": "java_unrelated.java", "label": 0, "category": "unrelated"},
+    {"a": "c_original.c", "b": "c_modified.c", "label": 1, "category": "renamed"},
+    {"a": "c_original.c", "b": "c_unrelated.c", "label": 0, "category": "unrelated"},
+    {"a": "js_original.js", "b": "js_modified.js", "label": 1, "category": "renamed"},
+    {"a": "js_original.js", "b": "js_unrelated.js", "label": 0, "category": "unrelated"},
+    {"a": "cpp_original.cpp", "b": "cpp_modified.cpp", "label": 1, "category": "renamed"},
+    {"a": "cpp_original.cpp", "b": "c_original.c", "label": 0, "category": "unrelated"}
+  ],
+  "language_samples": {
+    "en_original.txt": "en", "ur_translation.txt": "ur", "ar_translation.txt": "ar", "ps_translation.txt": "ps",
+    "pa_gurmukhi_translation.txt": "pa", "pa_shahmukhi_translation.txt": "pa", "skr_translation.txt": "skr",
+    "bal_translation.txt": "bal", "ur_unrelated.txt": "ur"
+  }
+}

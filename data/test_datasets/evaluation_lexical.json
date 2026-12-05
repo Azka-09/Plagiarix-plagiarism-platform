@@ -1,0 +1,503 @@
+{
+  "generated_at": "2026-11-27T17:23:55.381928+00:00",
+  "engine": "lexical-char-ngram-fallback",
+  "engine_kind": "lexical",
+  "document_threshold": 0.55,
+  "document_positive_coverage": 50.0,
+  "code_threshold": 60.0,
+  "documents": {
+    "overall": {
+      "n": 17,
+      "precision": 1.0,
+      "recall": 0.1,
+      "f1": 0.182,
+      "false_positive_rate": 0.0,
+      "tp": 1,
+      "fp": 0,
+      "tn": 7,
+      "fn": 9
+    },
+    "by_category": {
+      "exact": {
+        "n": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "paraphrase": {
+        "n": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1
+      },
+      "unrelated": {
+        "n": 2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "false_positive_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0
+      },
+      "same_topic": {
+        "n": 2,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "false_positive_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0
+      },
+      "cross_lingual": {
+        "n": 8,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 8
+      },
+      "cross_lingual_unrelated": {
+        "n": 3,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "false_positive_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0
+      }
+    },
+    "by_language_pair": {
+      "en-en": {
+        "n": 5,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.667,
+        "false_positive_rate": 0.0,
+        "tp": 1,
+        "fp": 0,
+        "tn": 3,
+        "fn": 1
+      },
+      "ur-en": {
+        "n": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 2,
+        "fn": 1
+      },
+      "ar-en": {
+        "n": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1
+      },
+      "ps-en": {
+        "n": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1
+      },
+      "pa-en": {
+        "n": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2
+      },
+      "skr-en": {
+        "n": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1
+      },
+      "bal-en": {
+        "n": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1
+      },
+      "ur-pa": {
+        "n": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null,
+        "false_positive_rate": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1
+      },
+      "ar-ur": {
+        "n": 1,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "false_positive_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0
+      },
+      "ur-ur": {
+        "n": 1,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "false_positive_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0
+      }
+    },
+    "pairs": [
+      {
+        "a": "en_original.txt",
+        "b": "en_copied.txt",
+        "label": 1,
+        "category": "exact",
+        "languages": "en-en",
+        "coverage": 100.0,
+        "predicted": 1,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "en_original.txt",
+        "b": "en_paraphrased.txt",
+        "label": 1,
+        "category": "paraphrase",
+        "languages": "en-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "en_original.txt",
+        "b": "en_unrelated.txt",
+        "label": 0,
+        "category": "unrelated",
+        "languages": "en-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "en_original.txt",
+        "b": "ai_style_sample.txt",
+        "label": 0,
+        "category": "same_topic",
+        "languages": "en-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "en_original.txt",
+        "b": "human_style_sample.txt",
+        "label": 0,
+        "category": "same_topic",
+        "languages": "en-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ur_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "ur-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ar_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "ar-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ps_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "ps-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "pa_gurmukhi_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "pa-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "pa_shahmukhi_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "pa-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "skr_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "skr-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "bal_translation.txt",
+        "b": "en_original.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "bal-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ur_translation.txt",
+        "b": "pa_shahmukhi_translation.txt",
+        "label": 1,
+        "category": "cross_lingual",
+        "languages": "ur-pa",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ur_unrelated.txt",
+        "b": "en_original.txt",
+        "label": 0,
+        "category": "cross_lingual_unrelated",
+        "languages": "ur-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ur_translation.txt",
+        "b": "en_unrelated.txt",
+        "label": 0,
+        "category": "cross_lingual_unrelated",
+        "languages": "ur-en",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ar_translation.txt",
+        "b": "ur_unrelated.txt",
+        "label": 0,
+        "category": "cross_lingual_unrelated",
+        "languages": "ar-ur",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      },
+      {
+        "a": "ur_translation.txt",
+        "b": "ur_unrelated.txt",
+        "label": 0,
+        "category": "unrelated",
+        "languages": "ur-ur",
+        "coverage": 0.0,
+        "predicted": 0,
+        "cross_lingual_status": "unavailable"
+      }
+    ]
+  },
+  "code": {
+    "overall": {
+      "n": 11,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 6,
+      "fp": 0,
+      "tn": 5,
+      "fn": 0
+    },
+    "pairs": [
+      {
+        "a": "python_original.py",
+        "b": "python_renamed.py",
+        "label": 1,
+        "category": "renamed",
+        "score": 96.5,
+        "predicted": 1,
+        "parser": "python-ast"
+      },
+      {
+        "a": "python_original.py",
+        "b": "python_reordered.py",
+        "label": 1,
+        "category": "reordered",
+        "score": 84.17,
+        "predicted": 1,
+        "parser": "python-ast"
+      },
+      {
+        "a": "python_original.py",
+        "b": "python_unrelated.py",
+        "label": 0,
+        "category": "unrelated",
+        "score": 7.34,
+        "predicted": 0,
+        "parser": "python-ast"
+      },
+      {
+        "a": "java_original.java",
+        "b": "java_modified.java",
+        "label": 1,
+        "category": "renamed",
+        "score": 87.81,
+        "predicted": 1,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "java_original.java",
+        "b": "java_unrelated.java",
+        "label": 0,
+        "category": "unrelated",
+        "score": 6.11,
+        "predicted": 0,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "c_original.c",
+        "b": "c_modified.c",
+        "label": 1,
+        "category": "renamed",
+        "score": 86.24,
+        "predicted": 1,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "c_original.c",
+        "b": "c_unrelated.c",
+        "label": 0,
+        "category": "unrelated",
+        "score": 18.45,
+        "predicted": 0,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "js_original.js",
+        "b": "js_modified.js",
+        "label": 1,
+        "category": "renamed",
+        "score": 93.33,
+        "predicted": 1,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "js_original.js",
+        "b": "js_unrelated.js",
+        "label": 0,
+        "category": "unrelated",
+        "score": 13.03,
+        "predicted": 0,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "cpp_original.cpp",
+        "b": "cpp_modified.cpp",
+        "label": 1,
+        "category": "renamed",
+        "score": 84.08,
+        "predicted": 1,
+        "parser": "tree-sitter"
+      },
+      {
+        "a": "cpp_original.cpp",
+        "b": "c_original.c",
+        "label": 0,
+        "category": "unrelated",
+        "score": 7.69,
+        "predicted": 0,
+        "parser": "tree-sitter"
+      }
+    ]
+  },
+  "language_identification": {
+    "correct": 9,
+    "total": 9,
+    "samples": {
+      "en_original.txt": true,
+      "ur_translation.txt": true,
+      "ar_translation.txt": true,
+      "ps_translation.txt": true,
+      "pa_gurmukhi_translation.txt": true,
+      "pa_shahmukhi_translation.txt": true,
+      "skr_translation.txt": true,
+      "bal_translation.txt": true,
+      "ur_unrelated.txt": true
+    }
+  },
+  "mean_pair_seconds": 0.0041
+}

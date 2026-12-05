@@ -1,0 +1,4 @@
+-r requirements-core.txt
+ruff==0.17.6
+bandit==1.9.4
+pre-commit>=3.7
